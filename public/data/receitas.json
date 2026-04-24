@@ -1,0 +1,948 @@
+[
+  {
+    "id": 1,
+    "categoria": "pratos-principais",
+    "nome": "Lasanha a Bolonhesa",
+    "descricao": "Massa em camadas com molho bolonhesa e bechamel.",
+    "ingredientes": [
+      "Molho bolonhesa",
+      "massa para lasanha",
+      "molho branco",
+      "mussarela",
+      "parmesao"
+    ],
+    "modoPreparo": "Refogue cebola e alho no azeite, adicione carne moida e deixe dourar. Junte molho de tomate e cozinhe por 20 minutos. Monte camadas de molho, massa, molho branco e queijos. Finalize com parmesao e asse a 200 graus por 35 minutos.",
+    "tempo": "45 minutos",
+    "imagem": "https://renata.com.br/images/receitas/141/renata-imagem-receitas-lasanha-a-bolonhesa-share.jpg"
+  },
+  {
+    "id": 2,
+    "categoria": "pratos-principais",
+    "nome": "Strogonoff de Frango",
+    "descricao": "Frango cremoso com molho levemente adocicado.",
+    "ingredientes": [
+      "Peito de frango",
+      "creme de leite",
+      "ketchup",
+      "mostarda",
+      "champignon"
+    ],
+    "modoPreparo": "Tempere o frango com sal e pimenta e doure em fogo alto. Acrescente champignon e misture ketchup e mostarda. Cozinhe por alguns minutos, adicione creme de leite e finalize sem deixar ferver. Sirva com arroz e batata palha.",
+    "tempo": "30 minutos",
+    "imagem": "https://www.cenariomt.com.br/wp-content/uploads/2023/06/como-fazer-strogonoff-de-frango.jpg"
+  },
+  {
+    "id": 3,
+    "categoria": "pratos-principais",
+    "nome": "Risoto de Cogumelos",
+    "descricao": "Arroz arboreo cremoso com mix de cogumelos.",
+    "ingredientes": [
+      "Arroz arboreo",
+      "cogumelos frescos",
+      "caldo de legumes",
+      "vinho branco",
+      "manteiga"
+    ],
+    "modoPreparo": "Refogue cebola na manteiga, adicione o arroz e sele. Coloque vinho branco e mexa ate evaporar. Acrescente caldo aos poucos, mexendo sempre. Junte cogumelos salteados, ajuste sal e finalize com parmesao.",
+    "tempo": "40 minutos",
+    "imagem": "https://cdn7.kiwilimon.com/recetaimagen/39552/51728.jpg"
+  },
+  {
+    "id": 4,
+    "categoria": "pratos-principais",
+    "nome": "Feijoada Completa",
+    "descricao": "Tradicional brasileira com carnes e feijao preto.",
+    "ingredientes": [
+      "Feijao preto",
+      "carne seca",
+      "costelinha",
+      "linguica",
+      "louro"
+    ],
+    "modoPreparo": "Dessalgue as carnes e cozinhe separadamente. Cozinhe o feijao com louro ate ficar macio. Adicione as carnes e deixe apurar em fogo baixo. Ajuste temperos e sirva com arroz, couve e farofa.",
+    "tempo": "2 horas",
+    "imagem": "https://th.bing.com/th/id/OIP.8VCDZ9F8GUVSaAZ8qdoGowHaER?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+  {
+    "id": 5,
+    "categoria": "pratos-principais",
+    "nome": "Frango ao Curry",
+    "descricao": "Molho cremoso com leite de coco e curry suave.",
+    "ingredientes": [
+      "Peito de frango",
+      "curry",
+      "leite de coco",
+      "cebola",
+      "alho"
+    ],
+    "modoPreparo": "Doure cebola e alho, acrescente frango em cubos e sele. Adicione curry e misture bem para liberar aroma. Coloque leite de coco e cozinhe ate engrossar levemente. Sirva com arroz branco.",
+    "tempo": "35 minutos",
+    "imagem": "https://cookingwithrachel.com/wp-content/uploads/2025/03/Image_3-2.png"
+  },
+  {
+    "id": 6,
+    "categoria": "pratos-principais",
+    "nome": "Bife Acebolado",
+    "descricao": "Bifes suculentos com cebola caramelizada.",
+    "ingredientes": [
+      "Bife bovino",
+      "cebola",
+      "alho",
+      "manteiga",
+      "azeite"
+    ],
+    "modoPreparo": "Tempere os bifes com sal e pimenta e sele em frigideira quente. Reserve a carne e refogue cebolas fatiadas com manteiga ate caramelizar. Retorne os bifes para pegar sabor e sirva em seguida.",
+    "tempo": "20 minutos",
+    "imagem": "https://www.receiteria.com.br/wp-content/uploads/receitas-de-bife-acebolado-1.jpg?x17678"
+  },
+  {
+    "id": 7,
+    "categoria": "pratos-principais",
+    "nome": "Escondidinho de Carne Seca",
+    "descricao": "Pure de mandioca gratinado com recheio de carne seca.",
+    "ingredientes": [
+      "Mandioca",
+      "carne seca desfiada",
+      "cebola",
+      "creme de leite",
+      "queijo"
+    ],
+    "modoPreparo": "Cozinhe mandioca e prepare um pure cremoso com manteiga. Refogue carne seca desfiada com cebola e cheiro-verde. Monte em refratario com recheio no meio e cubra com queijo. Leve ao forno para gratinar.",
+    "tempo": "50 minutos",
+    "imagem": "https://th.bing.com/th/id/R.3559744f7b7018221d623782cb2e574a?rik=ezEy2TuEfDXRsw&pid=ImgRaw&r=0"
+  },
+  {
+    "id": 8,
+    "categoria": "pratos-principais",
+    "nome": "Macarrao a Carbonara",
+    "descricao": "Massa cremosa com ovos, queijo e bacon.",
+    "ingredientes": [
+      "Espaguete",
+      "ovos",
+      "bacon",
+      "parmesao",
+      "pimenta-do-reino"
+    ],
+    "modoPreparo": "Cozinhe a massa al dente e reserve um pouco da agua do cozimento. Doure o bacon sem queimar. Misture ovos com parmesao e junte a massa quente fora do fogo. Adicione bacon e um pouco da agua para formar creme.",
+    "tempo": "25 minutos",
+    "imagem": "https://tse2.mm.bing.net/th/id/OIP.dvGnap7VNuMZyA4CFAYxNAHaE8?rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+  {
+    "id": 9,
+    "categoria": "pratos-principais",
+    "nome": "Moqueca de Peixe",
+    "descricao": "Peixe cozido com tomate, pimentao e leite de coco.",
+    "ingredientes": [
+      "Postas de peixe",
+      "tomate",
+      "pimentao",
+      "leite de coco",
+      "azeite de dende"
+    ],
+    "modoPreparo": "Tempere o peixe com limao, alho e sal. Em panela, monte camadas de cebola, tomate, pimentao e peixe. Acrescente leite de coco e azeite de dende. Cozinhe em fogo medio ate o peixe ficar macio.",
+    "tempo": "45 minutos",
+    "imagem": "https://files.agro20.com.br/uploads/2020/04/moqueca-de-peixe-2.jpg"
+  },
+  {
+    "id": 10,
+    "categoria": "pratos-principais",
+    "nome": "Nhoque ao Sugo",
+    "descricao": "Nhoque de batata com molho de tomate caseiro.",
+    "ingredientes": [
+      "Batata",
+      "farinha de trigo",
+      "molho de tomate",
+      "alho",
+      "manjericao"
+    ],
+    "modoPreparo": "Cozinhe e amasse as batatas ainda mornas. Misture farinha e sal ate formar massa macia. Modele os nhoques e cozinhe em agua fervente ate subir. Sirva com molho de tomate refogado e manjericao.",
+    "tempo": "45 minutos",
+    "imagem": "https://finodobino.com.br/wp-content/uploads/2023/10/como-fazer-nhoque-ao-sugo.webp"
+  },
+  {
+    "id": 11,
+    "categoria": "pratos-principais",
+    "nome": "Arroz de Forno Cremoso",
+    "descricao": "Arroz gratinado com frango desfiado e legumes.",
+    "ingredientes": [
+      "Arroz cozido",
+      "frango desfiado",
+      "milho",
+      "ervilha",
+      "creme de leite",
+      "queijo"
+    ],
+    "modoPreparo": "Misture arroz com frango, milho, ervilha e creme de leite. Tempere com sal e pimenta. Coloque em refratario, cubra com queijo e asse ate gratinar. Finalize com cheiro-verde.",
+    "tempo": "35 minutos",
+    "imagem": "https://naminhapanela.com/wp-content/uploads/2019/12/Arroz-de-Forno-3.jpg"
+  },
+  {
+    "id": 12,
+    "categoria": "pratos-principais",
+    "nome": "Panqueca de Carne",
+    "descricao": "Panquecas recheadas e cobertas com molho vermelho.",
+    "ingredientes": [
+      "Massa de panqueca",
+      "carne moida",
+      "molho de tomate",
+      "queijo"
+    ],
+    "modoPreparo": "Prepare o recheio de carne moida refogada com cebola e alho. Recheie as panquecas e enrole. Disponha em refratario, cubra com molho e queijo. Asse ate aquecer e gratinar levemente.",
+    "tempo": "40 minutos",
+    "imagem": "https://receitatodahora.com.br/wp-content/uploads/2023/03/panqueca-de-carne-moida-23-03.jpg"
+  },
+  {
+    "id": 13,
+    "categoria": "pratos-principais",
+    "nome": "Tilapia Assada com Ervas",
+    "descricao": "File de tilapia assado com limao e ervas frescas.",
+    "ingredientes": [
+      "File de tilapia",
+      "limao",
+      "alho",
+      "azeite",
+      "ervas finas"
+    ],
+    "modoPreparo": "Tempere a tilapia com sal, limao, alho e ervas. Disponha em assadeira untada com azeite. Leve ao forno preaquecido a 200 graus por cerca de 20 minutos. Sirva com legumes ou arroz.",
+    "tempo": "30 minutos",
+    "imagem": "https://www.receiteria.com.br/wp-content/uploads/tilapia-assada-com-manteiga-de-ervas-7-730x548.jpeg"
+  },
+  {
+    "id": 14,
+    "categoria": "pratos-principais",
+    "nome": "Lombo Suino Assado",
+    "descricao": "Lombo macio marinado em ervas e alho.",
+    "ingredientes": [
+      "Lombo suino",
+      "alho",
+      "mostarda",
+      "ervas",
+      "vinho branco"
+    ],
+    "modoPreparo": "Marine o lombo com alho, mostarda, ervas e vinho por pelo menos 2 horas. Sele rapidamente em panela para dourar. Asse coberto por 40 minutos e descubra para dourar. Fatie e sirva com o molho da assadeira.",
+    "tempo": "1 hora e 20 minutos",
+    "imagem": "https://assets.unileversolutions.com/recipes-v2/149044.jpg"
+  },
+  {
+    "id": 15,
+    "categoria": "pratos-principais",
+    "nome": "Quiche de Alho-Poro",
+    "descricao": "Torta salgada cremosa com massa crocante.",
+    "ingredientes": [
+      "Massa quebrada",
+      "alho-poro",
+      "ovos",
+      "creme de leite",
+      "queijo"
+    ],
+    "modoPreparo": "Refogue alho-poro em manteiga ate murchar. Bata ovos com creme de leite, sal e pimenta. Coloque o recheio sobre a massa e cubra com o creme. Asse ate firmar e dourar.",
+    "tempo": "50 minutos",
+    "imagem": "https://receitadelicia.com/wp-content/uploads/2017/01/quiche-alho-poro-01-e1484331849128.jpg"
+  },
+  {
+    "id": 16,
+    "categoria": "pratos-principais",
+    "nome": "Yakisoba de Carne e Legumes",
+    "descricao": "Massa oriental salteada com molho shoyu.",
+    "ingredientes": [
+      "Macarrao para yakisoba",
+      "carne em tiras",
+      "cenoura",
+      "brocolis",
+      "shoyu"
+    ],
+    "modoPreparo": "Cozinhe a massa e reserve. Salteie carne em fogo alto, depois legumes para manter crocancia. Acrescente a massa e molho de shoyu com um pouco de amido. Mexa ate encorpar e sirva quente.",
+    "tempo": "30 minutos",
+    "imagem": "https://fricassedefrango.com.br/wp-content/uploads/2025/07/como-fazer-yakissoba-de-carne-e-frango-e-legumes.jpg"
+  },
+  {
+    "id": 17,
+    "categoria": "pratos-principais",
+    "nome": "Bobó de Camarão",
+    "descricao": "Creme de mandioca com camarão e temperos baianos.",
+    "ingredientes": [
+      "Camarão limpo",
+      "mandioca",
+      "leite de coco",
+      "dende",
+      "coentro"
+    ],
+    "modoPreparo": "Cozinhe a mandioca e bata com parte do caldo ate virar creme. Refogue alho, cebola e tomate, acrescente camarao e cozinhe rapidamente. Junte o creme de mandioca, leite de coco e dende. Ajuste o sal e finalize com coentro.",
+    "tempo": "50 minutos",
+    "imagem": "https://espaconatelie.com.br/wp-content/uploads/2025/06/receita-bobo-de-camarao-1024x576.jpg"
+  },
+  {
+    "id": 18,
+    "categoria": "pratos-principais",
+    "nome": "Parmegiana de Frango",
+    "descricao": "File empanado com molho e queijo gratinado.",
+    "ingredientes": [
+      "Peito de frango",
+      "farinha de rosca",
+      "ovo",
+      "molho de tomate",
+      "mussarela"
+    ],
+    "modoPreparo": "Empane os files de frango em farinha, ovo e farinha de rosca. Frite ou asse ate dourar. Cubra com molho de tomate e mussarela. Leve ao forno para derreter e gratinar.",
+    "tempo": "45 minutos",
+    "imagem": "https://receitasmaravilhosa.com.br/wp-content/uploads/2022/10/file-de-frango-a-parmegiana--1024x597.png"
+  },
+  {
+    "id": 19,
+    "categoria": "pratos-principais",
+    "nome": "Arroz Carreteiro",
+    "descricao": "Receita campeira com carne seca e arroz.",
+    "ingredientes": [
+      "Arroz",
+      "carne seca desfiada",
+      "cebola",
+      "alho",
+      "cheiro-verde"
+    ],
+    "modoPreparo": "Dessalgue e cozinhe a carne seca, depois desfie. Refogue cebola e alho, junte a carne e o arroz. Acrescente agua quente e cozinhe ate secar. Finalize com cheiro-verde picado.",
+    "tempo": "40 minutos",
+    "imagem": "https://blog.pescagerais.com.br/wp-content/uploads/2022/04/arroz-carreteiro.jpg"
+  },
+  {
+    "id": 20,
+    "categoria": "pratos-principais",
+    "nome": "Fricasse de Frango",
+    "descricao": "Creme de milho com frango desfiado e batata palha.",
+    "ingredientes": [
+      "Frango desfiado",
+      "milho",
+      "creme de leite",
+      "requeijao",
+      "batata palha"
+    ],
+    "modoPreparo": "Bata milho, creme de leite e requeijao ate formar creme. Misture com frango desfiado temperado. Leve ao refratario, cubra com queijo e asse ate borbulhar. Finalize com batata palha antes de servir.",
+    "tempo": "40 minutos",
+    "imagem": "https://assets.unileversolutions.com/recipes-v2/212080.png"
+  },
+  {
+    "id": 21,
+    "categoria": "saladas",
+    "nome": "Salada Caesar",
+    "descricao": "Alface crocante com molho cremoso e croutons.",
+    "ingredientes": [
+      "Alface romana",
+      "frango grelhado",
+      "parmesao",
+      "croutons",
+      "molho caesar"
+    ],
+    "modoPreparo": "Grelhe o frango e corte em tiras. Lave e seque as folhas de alface. Misture o molho com a alface, adicione frango, croutons e parmesao. Sirva imediatamente para manter a crocancia.",
+    "tempo": "15 minutos",
+    "imagem": "https://img.saborosos.com.br/imagens/salada-caesar.jpg"
+  },
+  {
+    "id": 22,
+    "categoria": "saladas",
+    "nome": "Salada Grega",
+    "descricao": "Com pepino, tomate, cebola roxa e queijo feta.",
+    "ingredientes": [
+      "Tomate",
+      "pepino",
+      "cebola roxa",
+      "azeitonas",
+      "queijo feta"
+    ],
+    "modoPreparo": "Corte os legumes em cubos medios. Misture com azeitonas e tempere com azeite, sal, oregano e limao. Adicione o feta por cima para finalizar.",
+    "tempo": "15 minutos",
+    "imagem": "https://th.bing.com/th/id/R.1f2e45adbf945aa2bf21b8abc5e34c1c?rik=694vaeMwLPyhVg&pid=ImgRaw&r=0"
+  },
+  {
+    "id": 23,
+    "categoria": "saladas",
+    "nome": "Salada Caprese",
+    "descricao": "Classica italiana com tomate, mussarela e manjericao.",
+    "ingredientes": [
+      "Tomate",
+      "mussarela de bufala",
+      "manjericao",
+      "azeite",
+      "sal"
+    ],
+    "modoPreparo": "Fatie tomate e mussarela em rodelas. Monte alternando os ingredientes em travessa. Tempere com sal, azeite e folhas de manjericao. Sirva fria.",
+    "tempo": "10 minutos",
+    "imagem": "https://folhago.com.br/blogs/receitas-faceis/wp-content/uploads/2021/10/saladacaprese1-e1635023943837.jpg"
+  },
+  {
+    "id": 24,
+    "categoria": "saladas",
+    "nome": "Salada de Grão-de-Bico",
+    "descricao": "Proteica e refrescante para o dia a dia.",
+    "ingredientes": [
+      "Grao-de-bico cozido",
+      "tomate",
+      "cebola roxa",
+      "salsinha",
+      "limao"
+    ],
+    "modoPreparo": "Misture o grao-de-bico cozido com tomate e cebola picados. Tempere com limao, azeite, sal e pimenta. Finalize com salsinha picada e leve a geladeira por 20 minutos.",
+    "tempo": "20 minutos",
+    "imagem": "https://www.evino.com.br/blog/wp-content/uploads/2022/08/salada-de-grao-de-bico-scaled.jpg"
+  },
+  {
+    "id": 25,
+    "categoria": "saladas",
+    "nome": "Salada de Quinoa",
+    "descricao": "Quinoa com legumes e ervas frescas.",
+    "ingredientes": [
+      "Quinoa cozida",
+      "cenoura",
+      "pepino",
+      "tomate-cereja",
+      "hortela"
+    ],
+    "modoPreparo": "Cozinhe a quinoa e deixe esfriar. Misture com os legumes picados. Tempere com limao, azeite e sal. Finalize com hortela fresca.",
+    "tempo": "25 minutos",
+    "imagem": "https://canaldareceita.com.br/wp-content/uploads/2025/08/Salada-de-Quinoa-com-Frango-Grelhado-e-Legumes.jpg"
+  },
+  {
+    "id": 26,
+    "categoria": "saladas",
+    "nome": "Salada de Batata",
+    "descricao": "Batatas cozidas com molho suave e ervas.",
+    "ingredientes": [
+      "Batata",
+      "cenoura",
+      "maionese",
+      "mostarda",
+      "cheiro-verde"
+    ],
+    "modoPreparo": "Cozinhe batata e cenoura ate ficarem macias. Misture com maionese, mostarda, sal e pimenta. Adicione cheiro-verde e deixe gelar antes de servir.",
+    "tempo": "30 minutos",
+    "imagem": "https://tse4.mm.bing.net/th/id/OIP.Ba_kwkQsGzM902TwVwaCQwHaE7?rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+  {
+    "id": 27,
+    "categoria": "saladas",
+    "nome": "Salada Tropical",
+    "descricao": "Mix de folhas com manga e molho citrico.",
+    "ingredientes": [
+      "Folhas verdes",
+      "manga",
+      "tomate-cereja",
+      "castanhas",
+      "limao"
+    ],
+    "modoPreparo": "Higienize as folhas e corte a manga em cubos. Misture tudo com tomate-cereja e castanhas. Tempere com molho de limao, mel e azeite. Sirva gelada.",
+    "tempo": "15 minutos",
+    "imagem": "https://espaconatelie.com.br/wp-content/uploads/2024/04/salada-tropical.jpg"
+  },
+  {
+    "id": 28,
+    "categoria": "saladas",
+    "nome": "Salada de Macarrão",
+    "descricao": "Massa curta com legumes e molho leve.",
+    "ingredientes": [
+      "Macarrao parafuso",
+      "milho",
+      "ervilha",
+      "cenoura",
+      "iogurte natural"
+    ],
+    "modoPreparo": "Cozinhe a massa ate ficar al dente e resfrie. Misture com legumes cozidos e milho. Tempere com iogurte, limao, sal e pimenta. Finalize com cebolinha.",
+    "tempo": "25 minutos",
+    "imagem": "https://img.saborosos.com.br/imagens/salada-de-macarrao.jpg"
+  },
+  {
+    "id": 29,
+    "categoria": "saladas",
+    "nome": "Salada de Lentilha",
+    "descricao": "Lentilha cozida com legumes e azeite.",
+    "ingredientes": [
+      "Lentilha",
+      "tomate",
+      "cebola",
+      "pimentao",
+      "azeite"
+    ],
+    "modoPreparo": "Cozinhe a lentilha ate ficar al dente e escorra. Junte tomate, cebola e pimentao picados. Tempere com azeite, vinagre, sal e pimenta. Sirva morna ou fria.",
+    "tempo": "30 minutos",
+    "imagem": "https://receitanatureba.com/wp-content/uploads/2022/12/salada-de-lentilha-simples.jpg"
+  },
+  {
+    "id": 30,
+    "categoria": "saladas",
+    "nome": "Salada de Rúcula com Pêra",
+    "descricao": "Com nozes e toque de mel.",
+    "ingredientes": [
+      "Rucula",
+      "pera",
+      "nozes",
+      "queijo gorgonzola",
+      "mel"
+    ],
+    "modoPreparo": "Disponha rucula lavada em travessa. Acrescente fatias de pera, nozes e gorgonzola esfarelado. Regue com azeite e mel. Sirva na hora.",
+    "tempo": "10 minutos",
+    "imagem": "https://tse2.mm.bing.net/th/id/OIP.2zaplYKe6z5lJChx882bIQHaE7?rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+  {
+    "id": 31,
+    "categoria": "sobremesas",
+    "nome": "Brigadeiro",
+    "descricao": "Doce brasileiro tradicional de chocolate.",
+    "ingredientes": [
+      "Leite condensado",
+      "chocolate em po",
+      "manteiga",
+      "granulado"
+    ],
+    "modoPreparo": "Misture leite condensado, chocolate e manteiga em panela. Cozinhe em fogo baixo mexendo sempre ate desgrudar do fundo. Espere esfriar, enrole e passe no granulado.",
+    "tempo": "20 minutos",
+    "imagem": "https://pilotandofogao.com.br/wp-content/uploads/2022/08/Brigadeiro-gourmet-1024x683.jpg"
+  },
+  {
+    "id": 32,
+    "categoria": "sobremesas",
+    "nome": "Pudim de Leite",
+    "descricao": "Sobremesa cremosa com calda de caramelo.",
+    "ingredientes": [
+      "Leite condensado",
+      "leite",
+      "ovos",
+      "acucar"
+    ],
+    "modoPreparo": "Caramelize o acucar e espalhe na forma. Bata leite condensado, leite e ovos no liquidificador. Despeje na forma e asse em banho-maria ate firmar. Gele antes de desenformar.",
+    "tempo": "1 hora",
+    "imagem": "https://www.vovopalmirinha.com.br/wp-content/uploads/2016/06/pudim-1.jpg"
+  },
+  {
+    "id": 33,
+    "categoria": "sobremesas",
+    "nome": "Mousse de Maracuja",
+    "descricao": "Leve e refrescante com sabor tropical.",
+    "ingredientes": [
+      "Leite condensado",
+      "creme de leite",
+      "suco de maracuja"
+    ],
+    "modoPreparo": "Bata os ingredientes no liquidificador ate obter creme homogeneo. Distribua em tacas e leve para gelar por 2 horas. Decore com polpa de maracuja.",
+    "tempo": "15 minutos + geladeira",
+    "imagem": "https://tudodelicious.com/wp-content/uploads/2025/03/Mousse-de-Maracuja-1024x1024.jpeg"
+  },
+  {
+    "id": 34,
+    "categoria": "sobremesas",
+    "nome": "Brownie de Chocolate",
+    "descricao": "Massa densa e umida com crosta fina.",
+    "ingredientes": [
+      "Chocolate meio amargo",
+      "manteiga",
+      "ovos",
+      "acucar",
+      "farinha"
+    ],
+    "modoPreparo": "Derreta chocolate com manteiga e reserve. Bata ovos com acucar, adicione chocolate derretido e farinha. Leve ao forno preaquecido por cerca de 25 minutos. Corte em quadrados apos esfriar.",
+    "tempo": "40 minutos",
+    "imagem": "https://tse3.mm.bing.net/th/id/OIP.o3Wd3dK0MwKmW1TOEvV3YgHaE8?rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+  {
+    "id": 35,
+    "categoria": "sobremesas",
+    "nome": "Cheesecake de Frutas Vermelhas",
+    "descricao": "Base crocante com creme de queijo e cobertura.",
+    "ingredientes": [
+      "Biscoito maisena",
+      "manteiga",
+      "cream cheese",
+      "acucar",
+      "frutas vermelhas"
+    ],
+    "modoPreparo": "Triture biscoitos e misture com manteiga para formar a base. Asse rapidamente e reserve. Bata cream cheese com acucar e ovos, despeje sobre a base e asse ate firmar. Cubra com calda de frutas vermelhas.",
+    "tempo": "1 hora e 10 minutos",
+    "imagem": "https://guiadacozinha.com.br/wp-content/uploads/2019/10/cheesecake-frutas-vermelhas-1.jpg"
+  },
+  {
+    "id": 36,
+    "categoria": "sobremesas",
+    "nome": "Tiramisu",
+    "descricao": "Sobremesa italiana com cafe e cacau.",
+    "ingredientes": [
+      "Biscoito champagne",
+      "cafe",
+      "mascarpone",
+      "ovos",
+      "acucar",
+      "cacau"
+    ],
+    "modoPreparo": "Bata gemas com açucar e incorpore mascarpone. Umedeça biscoitos no café e monte camadas alternadas com o creme. Finalize com cacau em po e gele por algumas horas.",
+    "tempo": "35 minutos + geladeira",
+    "imagem": "https://www.flavoursholidays.co.uk/wp-content/uploads/2020/07/Tiramisu.jpg"
+  },
+  {
+    "id": 37,
+    "categoria": "sobremesas",
+    "nome": "Cocada Cremosa",
+    "descricao": "Doce de coco com textura macia.",
+    "ingredientes": [
+      "Coco ralado",
+      "leite condensado",
+      "leite",
+      "manteiga"
+    ],
+    "modoPreparo": "Leve todos os ingredientes ao fogo baixo, mexendo sem parar. Cozinhe ate engrossar e ganhar brilho. Sirva em potinhos ou deixe esfriar para firmar.",
+    "tempo": "25 minutos",
+    "imagem": "https://pilotandofogao.com.br/wp-content/uploads/2022/09/Cocada-Cremosa-Com-Leite-Em-Po.jpg"
+  },
+  {
+    "id": 38,
+    "categoria": "sobremesas",
+    "nome": "Torta de Limão",
+    "descricao": "Base crocante com creme citrico e merengue.",
+    "ingredientes": [
+      "Biscoito maisena",
+      "leite condensado",
+      "limao",
+      "creme de leite",
+      "claras"
+    ],
+    "modoPreparo": "Prepare a base com biscoito triturado e manteiga e asse por 10 minutos. Misture leite condensado com limao e creme de leite para o recheio. Cubra com merengue e leve para dourar rapidamente.",
+    "tempo": "45 minutos",
+    "imagem": "https://receitatodahora.com.br/wp-content/uploads/2022/11/torta-de-limao-receita-toda-hora-1024x688.jpg"
+  },
+  {
+    "id": 39,
+    "categoria": "sobremesas",
+    "nome": "Pavê de Chocolate",
+    "descricao": "Camadas de creme e biscoito umedecido.",
+    "ingredientes": [
+      "Biscoito maisena",
+      "leite",
+      "chocolate",
+      "leite condensado",
+      "creme de leite"
+    ],
+    "modoPreparo": "Prepare um creme de chocolate no fogo com leite condensado. Monte camadas alternando biscoito umedecido e creme. Finalize com raspas de chocolate e leve para gelar.",
+    "tempo": "35 minutos + geladeira",
+    "imagem": "https://th.bing.com/th/id/R.09cfacaec98b5d4d24e305f26b3b221c?rik=1beAWqRz%2brtw2Q&pid=ImgRaw&r=0"
+  },
+  {
+    "id": 40,
+    "categoria": "sobremesas",
+    "nome": "Banoffee",
+    "descricao": "Torta com banana, doce de leite e chantilly.",
+    "ingredientes": [
+      "Bolacha",
+      "manteiga",
+      "banana",
+      "doce de leite",
+      "chantilly"
+    ],
+    "modoPreparo": "Faça a base com bolacha triturada e manteiga e leve ao forno rapidamente. Espalhe doce de leite sobre a base e cubra com rodelas de banana. Finalize com chantilly e canela.",
+    "tempo": "30 minutos + geladeira",
+    "imagem": "https://www.guiadasemana.com.br/contentFiles/image/2023/12/FEA/71529_receita-banoffee-na-travessa-8.jpg"
+  },
+  {
+    "id": 41,
+    "categoria": "sobremesas",
+    "nome": "Arroz Doce",
+    "descricao": "Sobremesa classica com canela e leite.",
+    "ingredientes": [
+      "Arroz",
+      "leite",
+      "leite condensado",
+      "canela",
+      "cravo"
+    ],
+    "modoPreparo": "Cozinhe o arroz em agua ate quase secar. Adicione leite e cozinhe em fogo baixo ate ficar macio. Junte leite condensado e mexa ate engrossar. Sirva com canela por cima.",
+    "tempo": "40 minutos",
+    "imagem": "https://receitadaboa.com.br/wp-content/uploads/2024/04/iStock-119394438.jpg"
+  },
+  {
+    "id": 42,
+    "categoria": "sobremesas",
+    "nome": "Quindim",
+    "descricao": "Doce amarelinho de coco e gemas.",
+    "ingredientes": [
+      "Gemas",
+      "acucar",
+      "coco ralado",
+      "manteiga"
+    ],
+    "modoPreparo": "Misture gemas peneiradas com acucar e coco ralado. Unte forminhas com manteiga e acucar. Asse em banho-maria ate firmar e dourar levemente. Desenforme frio.",
+    "tempo": "50 minutos",
+    "imagem": "https://cdn.casaeculinaria.com/wp-content/uploads/2023/01/31164247/quindim.jpg"
+  },
+  {
+    "id": 43,
+    "categoria": "sobremesas",
+    "nome": "Curau de Milho",
+    "descricao": "Creme doce de milho com canela.",
+    "ingredientes": [
+      "Milho verde",
+      "leite",
+      "acucar",
+      "canela"
+    ],
+    "modoPreparo": "Bata milho com leite e coe para retirar o bagaço. Leve ao fogo com acucar mexendo ate engrossar. Sirva em tigelas e polvilhe canela.",
+    "tempo": "30 minutos",
+    "imagem": "https://receitasobremesa.com.br/wp-content/uploads/2023/07/curau-de-milho-verde.webp"
+  },
+  {
+    "id": 44,
+    "categoria": "sobremesas",
+    "nome": "Bolo de Cenoura com Chocolate",
+    "descricao": "Bolo fofinho coberto com calda de chocolate.",
+    "ingredientes": [
+      "Cenoura",
+      "ovos",
+      "oleo",
+      "acucar",
+      "farinha",
+      "chocolate em po"
+    ],
+    "modoPreparo": "Bata cenoura, ovos e oleo no liquidificador. Misture com os secos e asse em forma untada. Prepare calda com chocolate, manteiga e leite. Espalhe no bolo ainda morno.",
+    "tempo": "50 minutos",
+    "imagem": "https://receitatodahora.com.br/wp-content/uploads/2024/11/bolo-de-cenoura-com-chocolate-1411.jpg"
+  },
+  {
+    "id": 45,
+    "categoria": "sobremesas",
+    "nome": "Mousse de Chocolate",
+    "descricao": "Sobremesa aerada com sabor intenso.",
+    "ingredientes": [
+      "Chocolate meio amargo",
+      "creme de leite",
+      "claras",
+      "acucar"
+    ],
+    "modoPreparo": "Derreta o chocolate e misture com creme de leite. Bata claras em neve com acucar e incorpore delicadamente. Leve para gelar ate firmar.",
+    "tempo": "25 minutos + geladeira",
+    "imagem": "https://receitadaboa.com.br/wp-content/uploads/2024/04/iStock-623897390-1.jpg"
+  },
+  {
+    "id": 46,
+    "categoria": "sobremesas",
+    "nome": "Romeu e Julieta na Taça",
+    "descricao": "Combinação de goiabada e creme de queijo.",
+    "ingredientes": [
+      "Goiabada",
+      "cream cheese",
+      "creme de leite",
+      "acucar"
+    ],
+    "modoPreparo": "Derreta a goiabada com um pouco de agua para formar calda. Bata cream cheese com creme de leite e açucar ate ficar liso. Monte em tacas alternando creme e calda.",
+    "tempo": "20 minutos",
+    "imagem": "https://i.pinimg.com/originals/59/86/84/5986847a8c9c83956adc69d42c89e9fa.jpg"
+  },
+  {
+    "id": 47,
+    "categoria": "sobremesas",
+    "nome": "Panna Cotta de Baunilha",
+    "descricao": "Creme italiano suave com calda de frutas.",
+    "ingredientes": [
+      "Creme de leite",
+      "leite",
+      "acucar",
+      "gelatina",
+      "baunilha"
+    ],
+    "modoPreparo": "Aqueça creme de leite com leite, açucar e baunilha sem ferver. Dissolva a gelatina e misture ao creme. Coloque em formas e leve para gelar. Sirva com calda de frutas.",
+    "tempo": "20 minutos + geladeira",
+    "imagem": "https://cocinarrecetasdepostres.net/po/wp-content/uploads/2020/06/Panna-cotta-de-baunilha-com-calda-de-laranja.jpg"
+  },
+  {
+    "id": 48,
+    "categoria": "sobremesas",
+    "nome": "Cookie de Chocolate",
+    "descricao": "Biscoito macio por dentro e crocante por fora.",
+    "ingredientes": [
+      "Farinha",
+      "manteiga",
+      "acucar",
+      "chocolate em gotas",
+      "ovo"
+    ],
+    "modoPreparo": "Bata manteiga com acucares e acrescente ovo. Adicione farinha e gotas de chocolate. Modele porções e asse em forno preaquecido ate dourar as bordas. Espere amornar para servir.",
+    "tempo": "30 minutos",
+    "imagem": "https://img.saborosos.com.br/imagens/cookie-de-chocolate.jpg"
+  },
+  {
+    "id": 49,
+    "categoria": "sobremesas",
+    "nome": "Palha Italiana",
+    "descricao": "Doce de brigadeiro com biscoito picado.",
+    "ingredientes": [
+      "Leite condensado",
+      "chocolate em po",
+      "manteiga",
+      "biscoito maisena"
+    ],
+    "modoPreparo": "Prepare um brigadeiro de colher e desligue o fogo. Misture biscoito picado e espalhe em forma forrada. Deixe esfriar, corte em quadrados e passe no acucar refinado.",
+    "tempo": "25 minutos",
+    "imagem": "https://www.aminhafestinha.com/wp-content/uploads/2020/03/Depositphotos_91638386_xl-2015-1024x1024.jpg"
+  },
+  {
+    "id": 50,
+    "categoria": "sobremesas",
+    "nome": "Sorvete Caseiro de Morango",
+    "descricao": "Sobremesa gelada e cremosa de fruta.",
+    "ingredientes": [
+      "Morango",
+      "creme de leite",
+      "leite condensado",
+      "limao"
+    ],
+    "modoPreparo": "Bata morangos com leite condensado e creme de leite no liquidificador. Acrescente gotas de limao para realçar o sabor. Leve ao freezer mexendo a cada hora nas primeiras 3 horas para ficar cremoso.",
+    "tempo": "20 minutos + freezer",
+    "imagem": "https://olhaquereceita.com.br/wp-content/uploads/2022/09/sorvete-de-morango-caseiro-em-5-minutos.jpg"
+  },
+  {
+    "id": 51,
+    "categoria": "bebidas",
+    "nome": "Limonada Suiça",
+    "descricao": "Bebida citrica cremosa e refrescante.",
+    "ingredientes": [
+      "Limão",
+      "agua gelada",
+      "leite condensado",
+      "gelo"
+    ],
+    "modoPreparo": "Bata limao com agua rapidamente e coe. Retorne ao liquidificador com leite condensado e gelo. Bata ate espumar e sirva na hora.",
+    "tempo": "10 minutos",
+    "imagem": "https://cdn.casaeculinaria.com/wp-content/uploads/2024/04/29114609/Limonada-suica-1.webp"
+  },
+  {
+    "id": 52,
+    "categoria": "bebidas",
+    "nome": "Suco Detox Verde",
+    "descricao": "Suco natural com couve, abacaxi e hortela.",
+    "ingredientes": [
+      "Couve",
+      "abacaxi",
+      "agua de coco",
+      "hortela",
+      "gelo"
+    ],
+    "modoPreparo": "Bata todos os ingredientes no liquidificador ate ficar homogeneo. Coe se preferir textura mais leve. Sirva gelado imediatamente.",
+    "tempo": "8 minutos",
+    "imagem": "https://eternamentesaudavel.com.br/wp-content/uploads/2018/09/suco-verde-detox.jpg"
+  },
+  {
+    "id": 53,
+    "categoria": "bebidas",
+    "nome": "Vitamina de Banana",
+    "descricao": "Bebida cremosa para cafe da manha.",
+    "ingredientes": [
+      "Banana",
+      "leite",
+      "aveia",
+      "mel",
+      "canela"
+    ],
+    "modoPreparo": "Coloque os ingredientes no liquidificador e bata ate ficar cremoso. Ajuste o mel conforme o doce desejado. Sirva em seguida.",
+    "tempo": "5 minutos",
+    "imagem": "https://receitadaboa.com.br/wp-content/uploads/2024/08/iStock-1451859766.jpg"
+  },
+  {
+    "id": 54,
+    "categoria": "bebidas",
+    "nome": "Cha Gelado de Pessego",
+    "descricao": "Cha suave com frutas e gelo.",
+    "ingredientes": [
+      "Cha preto",
+      "pessego",
+      "acucar",
+      "limao",
+      "gelo"
+    ],
+    "modoPreparo": "Prepare o cha e deixe esfriar. Bata parte do pessego para dar sabor e cor. Misture com cha, limao e acucar. Sirva com cubos de gelo e fatias de pessego.",
+    "tempo": "15 minutos",
+    "imagem": "https://guiadacozinha.com.br/wp-content/uploads/2023/09/Cha-gelado-de-pessego.jpg"
+  },
+  {
+    "id": 55,
+    "categoria": "bebidas",
+    "nome": "Chocolate Quente Cremoso",
+    "descricao": "Bebida quente para dias frios.",
+    "ingredientes": [
+      "Leite",
+      "chocolate em po",
+      "amido de milho",
+      "creme de leite"
+    ],
+    "modoPreparo": "Misture leite, chocolate e amido ainda frio. Leve ao fogo mexendo ate engrossar. Finalize com creme de leite para ficar aveludado e sirva quente.",
+    "tempo": "12 minutos",
+    "imagem": "https://assets.unileversolutions.com/recipes-v2/54812.jpg"
+  },
+  {
+    "id": 56,
+    "categoria": "bebidas",
+    "nome": "Café Gelado",
+    "descricao": "Café forte com leite e gelo.",
+    "ingredientes": [
+      "Café coado",
+      "leite",
+      "acucar",
+      "gelo"
+    ],
+    "modoPreparo": "Prepare cafe forte e deixe esfriar. Bata com leite, gelo e acucar a gosto. Sirva em copo alto com mais gelo.",
+    "tempo": "10 minutos",
+    "imagem": "https://tse2.mm.bing.net/th/id/OIP.NNuHvYoOSPgoud7ADqTzwgHaE8?rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+  {
+    "id": 57,
+    "categoria": "bebidas",
+    "nome": "Smoothie de Morango",
+    "descricao": "Bebida gelada de frutas com iogurte.",
+    "ingredientes": [
+      "Morango",
+      "iogurte natural",
+      "mel",
+      "gelo"
+    ],
+    "modoPreparo": "Bata morangos, iogurte, mel e gelo ate formar creme uniforme. Ajuste a doçura e sirva imediatamente.",
+    "tempo": "7 minutos",
+    "imagem": "https://guiadacozinha.com.br/wp-content/uploads/2024/09/Smoothie-de-morango.jpg"
+  },
+  {
+    "id": 58,
+    "categoria": "bebidas",
+    "nome": "Mojito Sem Alcool",
+    "descricao": "Drink refrescante de limao e hortela.",
+    "ingredientes": [
+      "Limao",
+      "hortela",
+      "agua com gas",
+      "acucar",
+      "gelo"
+    ],
+    "modoPreparo": "Amasse hortela com limao e acucar no copo. Complete com gelo e agua com gas. Misture delicadamente e sirva na hora.",
+    "tempo": "8 minutos",
+    "imagem": "https://mandareceitas.com.br/wp-content/uploads/2023/12/Virgin-Mojito-Sem-Alcool-1024x563.jpg"
+  },
+  {
+    "id": 59,
+    "categoria": "bebidas",
+    "nome": "Suco de Maracuja",
+    "descricao": "Suco tropical com toque azedinho.",
+    "ingredientes": [
+      "Polpa de maracuja",
+      "agua",
+      "acucar",
+      "gelo"
+    ],
+    "modoPreparo": "Bata a polpa com agua rapidamente para nao triturar demais as sementes. Coe e adoce a gosto. Sirva com gelo.",
+    "tempo": "6 minutos",
+    "imagem": "https://espaconatelie.com.br/wp-content/uploads/2024/09/suco-de-maracuja.jpg"
+  },
+  {
+    "id": 60,
+    "categoria": "bebidas",
+    "nome": "Frappuccino Caseiro",
+    "descricao": "Café gelado batido com textura cremosa.",
+    "ingredientes": [
+      "Cafe",
+      "leite",
+      "gelo",
+      "cacau",
+      "chantilly"
+    ],
+    "modoPreparo": "Bata cafe frio com leite, gelo e cacau ate encorpar. Sirva em copo alto e finalize com chantilly. Polvilhe chocolate por cima.",
+    "tempo": "10 minutos",
+    "imagem": "https://chocolatecoveredkatie.com/wp-content/uploads/2019/07/5-Ingredient-Easy-Homemade-Frappuccino-Recipe.jpg"
+  }
+]
